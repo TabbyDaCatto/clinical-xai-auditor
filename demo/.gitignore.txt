@@ -1,0 +1,4 @@
+weights/*.pth
+*.pth
+__pycache__/
+.gradio/
